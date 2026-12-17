@@ -1,0 +1,5 @@
+{
+  "tech_notes.txt": ["python", "rust", "webgl", "wasm", "api"],
+  "research_articles.txt": ["case study", "analysis", "architecture"],
+  "drafts_and_memos.txt": ["summary", "outline", "draft"]
+}
