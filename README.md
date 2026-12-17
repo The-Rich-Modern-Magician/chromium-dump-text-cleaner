@@ -34,3 +34,5 @@ python3 dump_text_cleaner.py -i raw_dump_extract.txt -o ./cleaned_output -c cate
 ### License
 
 MIT License — Copyright (c) 2026 The-Rich-Modern-Magician
+
+https://dev.to/therichmodernmagician/case-study-02-rescuing-deduplicating-multilingual-text-from-crashed-chromium-memory-dumps-i3o
